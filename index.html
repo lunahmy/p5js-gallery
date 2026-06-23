@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luna's p5.js</title> 
+  <link rel="icon" href="img/logo-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allerta&family=Georama:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="widget.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="jelly.css">
+</head>
+<body>
+  <div class="main">
+    <span class="header">
+      <p>Best experienced on desktop. Some features not supported on mobile. Some sketches may slow down your browser.</p>
+    </span>
+
+    <div class="mainLeft">
+        <div id="p5js-sketch-container"></div>
+    </div>
+
+    <div class="mainRight">
+      <div class="row1">
+        <div id="p5js-widget-ui" class="select-glass">
+          <select id="p5js-sketch-select" class="fill-dark"></select>
+        </div>
+         <div class="topBox">
+          <h2 id="p5js-sketch-title">
+          </h2>
+          <div id="p5js-sketch-instructions">
+          </div>
+        </div>
+      </div>
+      <div class="row2">
+        <p id="p5js-sketch-description">
+        </p>
+      </div>
+      <!-- <div class="row3">
+        <h3>Key Snippet</h3>
+          <div class="codeWrapper">
+            <div class="codeContainer fill-dark glass">
+              <div class="codeScroll">
+                <pre><code id="p5js-sketch-snippet"></code></pre>
+              </div>
+            </div>
+          </div>
+      </div> -->
+      <div class="row4">
+        <div class="snippet-lightbox-button">
+          <p>View Code Snippet</p>
+        </div>
+        <div class="snippet-lightbox-container">
+          <div class="lightbox-content">
+            <div class="codeWrapper">
+              <div class="codeContainer">
+                <div class="codeScroll">
+                  <pre><code id="p5js-sketch-snippet"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="link-out">
+          <a target="_blank" id="p5js-sketch-link"> <p>View in p5.js Editor</p></a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+   
+
+  <!-- p5.js libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/addons/p5.sound.min.js"></script>
+  <script src="widget.js"></script>
+</body>
+</html>

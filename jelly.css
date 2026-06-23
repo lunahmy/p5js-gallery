@@ -1,0 +1,33 @@
+/*<select> element effects */ 
+:root {
+  --brand-blue-color: rgb(0, 102, 235);
+  --brand-lightblue-color: rgb(27, 198, 236);
+  --brand-white-color: #fff;
+  --brand-black-color: #222222;
+  --brand-green-color: #91E651;
+  --brand-pink-color: #D67AC4; 
+}
+
+
+@keyframes jelly {
+	from,to {
+		-webkit-transform: scale(1,1);
+		transform: scale(1,1)
+	}
+	25% {
+		-webkit-transform: scale(.9,1.1);
+		transform: scale(.9,1.1)
+	}
+	50% {
+		-webkit-transform: scale(1.1,.9);
+		transform: scale(1.1,.9)
+	}
+	75% {
+		-webkit-transform: scale(.95,1.05);
+		transform: scale(.95,1.05)
+	}
+
+}
+
+
+/*<div> container efects */ 
